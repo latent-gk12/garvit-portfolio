@@ -1,5 +1,16 @@
 # Garvit Sharma — AI/ML Engineer Personal Portfolio Website
 
+Aspiring AI/ML Engineer & Data Scientist.
+
+## 🌐 Live Portfolio
+
+[View My Portfolio](https://garvit-portfolio-five-peach.vercel.app/)
+
+## 👨‍💻 About Me
+
+I'm an aspiring AI/ML Engineer and Data Scientist interested in building
+intelligent solutions and working with modern technologies.
+
 A bespoke, recruiter-focused portfolio built with **React 18**, **TypeScript**, **Tailwind CSS**, and **Vite**, engineered with an **"Obsidian Neural" / Dark Luxury AI Editorial** aesthetic.
 
 ---
@@ -49,3 +60,6 @@ npm run build
 ```bash
 npm run preview
 ```
+## 📫 Connect With Me
+
+- GitHub: https://github.com/latent-gk12
